@@ -1,0 +1,16 @@
+name = "democracy-jukebox-api"
+main = "src/index.js"
+compatibility_date = "2026-02-26"
+
+[vars]
+CORS_ALLOW_ORIGIN = "*"
+MAX_QUEUE_LENGTH = "40"
+MAX_TITLE_LENGTH = "80"
+MAX_URL_LENGTH = "300"
+SUBMIT_COOLDOWN_MS = "20000"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "democracy-jukebox"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"

@@ -1,0 +1,99 @@
+body[data-theme="cybergrowth"] {
+  --bg: #05080a;
+  --surface: rgba(7, 22, 18, 0.74);
+  --surface-2: rgba(7, 17, 13, 0.82);
+  --text: #d3ffe3;
+  --muted: #86ba9f;
+  --line: rgba(95, 197, 154, 0.56);
+  --accent: #46ffc8;
+  --accent-contrast: #012018;
+  --danger: #ff6d92;
+
+  --radius: 0.35rem;
+  --shadow: 0 0 0 1px rgba(89, 191, 150, 0.14), 0 0 26px rgba(32, 180, 121, 0.2);
+}
+
+body[data-theme="cybergrowth"] {
+  font-family: var(--font-body);
+  letter-spacing: 0.035em;
+}
+
+body[data-theme="cybergrowth"]::before,
+body[data-theme="cybergrowth"]::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body[data-theme="cybergrowth"]::before {
+  background:
+    radial-gradient(circle at 12% 16%, rgba(23, 166, 116, 0.3), transparent 33%),
+    radial-gradient(circle at 88% 76%, rgba(70, 255, 200, 0.22), transparent 30%),
+    linear-gradient(130deg, #03110d, #05080a 58%, #05140f);
+}
+
+body[data-theme="cybergrowth"]::after {
+  background-image:
+    linear-gradient(90deg, rgba(76, 185, 143, 0.07) 1px, transparent 1px),
+    linear-gradient(rgba(76, 185, 143, 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mix-blend-mode: screen;
+  opacity: 0.48;
+}
+
+body[data-theme="cybergrowth"] .app-shell::before {
+  content: "";
+  position: absolute;
+  inset: -0.8rem;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 6% 95%, rgba(81, 143, 82, 0.31), transparent 42%),
+    radial-gradient(ellipse at 94% 10%, rgba(81, 143, 82, 0.25), transparent 40%);
+}
+
+body[data-theme="cybergrowth"] .panel {
+  backdrop-filter: blur(2px);
+}
+
+body[data-theme="cybergrowth"] .panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 100% 2%, rgba(120, 209, 137, 0.22) 0, transparent 27%),
+    linear-gradient(115deg, transparent 68%, rgba(80, 126, 70, 0.22) 74%, transparent 86%);
+  opacity: 0.92;
+}
+
+body[data-theme="cybergrowth"] .panel::after {
+  content: "";
+  position: absolute;
+  width: 52px;
+  height: 16px;
+  right: -6px;
+  bottom: -4px;
+  border-left: 2px solid rgba(101, 201, 132, 0.45);
+  border-bottom: 2px solid rgba(101, 201, 132, 0.45);
+  border-radius: 0 0 0 14px;
+  transform: rotate(-6deg);
+  pointer-events: none;
+  opacity: 0.82;
+}
+
+body[data-theme="cybergrowth"] h1,
+body[data-theme="cybergrowth"] h2,
+body[data-theme="cybergrowth"] .theme-btn,
+body[data-theme="cybergrowth"] .btn,
+body[data-theme="cybergrowth"] .now-playing-meta .track-title,
+body[data-theme="cybergrowth"] .queue-item-main .song-title,
+body[data-theme="cybergrowth"] .brand .eyebrow {
+  font-family: var(--font-alt);
+}
+
+body[data-theme="cybergrowth"] .btn-primary {
+  box-shadow: 0 0 16px rgba(70, 255, 200, 0.32);
+}

@@ -1,0 +1,39 @@
+body[data-theme="eightbit"] {
+  --bg: #111223;
+  --surface: #1b1e38;
+  --surface-2: #24284a;
+  --text: #e8ecff;
+  --muted: #aeb7f5;
+  --line: #6a76bf;
+  --accent: #49f2a5;
+  --accent-contrast: #031f14;
+  --danger: #ff6e93;
+
+  --radius: 0;
+  --shadow: 4px 4px 0 #0a0b16;
+}
+
+body[data-theme="eightbit"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.03) 0,
+    rgba(255, 255, 255, 0.03) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body[data-theme="eightbit"] .panel,
+body[data-theme="eightbit"] .status-line,
+body[data-theme="eightbit"] .queue-item,
+body[data-theme="eightbit"] .player-host,
+body[data-theme="eightbit"] .vote-count,
+body[data-theme="eightbit"] .submit-form input {
+  image-rendering: pixelated;
+}
